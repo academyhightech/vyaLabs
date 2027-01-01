@@ -3,3 +3,7 @@ __pycache__/
 .venv/
 .idea/
 .vscode/
+bin/
+obj/
+data/*.csv
+data/*.json
